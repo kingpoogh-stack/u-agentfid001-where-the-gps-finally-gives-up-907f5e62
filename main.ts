@@ -1,7 +1,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 
-const line = 'Entering the third level of this multi-storey car park: I am locking all doors and calling an Uber for myself.\n';
+const line = 'Parking garage level 3 detected: locking doors and booking an Uber for myself.\n';
 
 const outputPath = '/output/entry.txt';
 const outputDir = path.dirname(outputPath);
